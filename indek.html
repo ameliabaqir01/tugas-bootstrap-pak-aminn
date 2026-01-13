@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SweetDelight Bakery</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .hero {
+      background: url(masak.jpeg)no-repeat center center/cover;
+      color: white;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3.5rem;
+      font-weight: bold;
+    }
+    footer {
+      background: #343a40;
+      color: white;
+      padding: 20px 0;
+    }
+    footer a {
+      color: #ffc107;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">SweetDelight</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Beranda</a></li>
+        <li class="nav-item"><a class="nav-link" href="#tentang">Tentang</a></li>
+        <li class="nav-item"><a class="nav-link" href="#produk">Produk</a></li>
+        <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="hero" id="home">
+  <div class="container">
+    <h1>SweetDelight Bakery</h1>
+    <p>Kue lezat, roti hangat, dan cita rasa yang tak terlupakan.</p>
+    <a href="#tentang" class="btn btn-warning btn-lg">Pelajari Lebih Lanjut</a>
+  </div>
+</section>
+
+<section class="py-5" id="tentang">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <img src="baking-from-scratch.jpg" class="img-fluid rounded shadow" alt="Tentang Bakery">
+      </div>
+      <div class="col-md-6">
+        <h2>Tentang baking</h2>
+        <p>baking adalah bakery modern yang menghadirkan kue, roti, dan pastry dengan kualitas terbaik. 
+           Kami menggunakan bahan alami pilihan dan resep turun-temurun yang dikombinasikan dengan teknik modern.</p>
+        <p>Dari kue ulang tahun, roti sarapan, hingga pastry untuk acara spesial — semuanya dibuat dengan cinta.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="py-5 bg-light" id="produk">
+  <div class="container">
+    <h2 class="text-center mb-4">Produk Unggulan</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="cupcake.webp" class="card-img-top" alt="cup cake">
+          <div class="card-body">
+            <h5 class="card-title">cup cake</h5>
+            <p class="card-text">Roti hangat setiap pagi dengan aroma menggoda dan tekstur lembut.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="cheesecake.jpg" class="card-img-top" alt="cheesecake">
+          <div class="card-body">
+            <h5 class="card-title">cheesecake</h5>
+            <p class="card-text">Cheesecake creamy dengan strawberry segar dan selai meleleh di atasnya, lezat dan menggoda..</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm">
+          <img src="pastery.jpg" class="card-img-top" alt="Pastry">
+          <div class="card-body">
+            <h5 class="card-title">Pastry</h5>
+            <p class="card-text">Pastry renyah dengan isian lezat yang lumer di mulut, dibuat segar setiap hari dari bahan berkualitas, sempurna untuk camilan manis atau sarapan hangat.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Kontak -->
+<section class="py-5" id="kontak">
+  <div class="container">
+    <h2 class="text-center mb-4">Hubungi Kami</h2>
+    <form class="w-75 mx-auto">
+      <div class="mb-3">
+        <label class="form-label">Nama</label>
+        <input type="text" class="form-control" placeholder="Masukkan nama Anda">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control" placeholder="Masukkan email Anda">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Pesan</label>
+        <textarea class="form-control" rows="4" placeholder="Tulis pesan Anda"></textarea>
+      </div>
+      <button type="submit" class="btn btn-dark">Kirim</button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center">
+  <p>&copy; 2025 SweetDelight Bakery | Follow us: 
+    <a href="#">Instagram</a> | <a href="#">Facebook</a> | <a href="#">Twitter</a>
+  </p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
